@@ -47,7 +47,7 @@
     <dependency>
         <groupId>io.appium</groupId>
         <artifactId>java-client</artifactId>
-        <version>8.6.0</version>
+        <version>11.1.0</version>
     </dependency>
     <!--
       Provides javax.annotation.Nullable. java-client 8.x pulled this in
